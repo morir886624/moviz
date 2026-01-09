@@ -1,4 +1,4 @@
-export class AuthService {
+export class  AuthService {
     _getUsers() {
         return JSON.parse(localStorage.getItem('users')) || [];
     }
